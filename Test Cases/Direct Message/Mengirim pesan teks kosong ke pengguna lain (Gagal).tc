@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Mengirim pesan teks kosong ke pengguna lain (Gagal)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>63627f6b-1118-4a50-857f-b7ea837a9db1</testCaseGuid>
+</TestCaseEntity>

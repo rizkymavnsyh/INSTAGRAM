@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Mengubah username dengan karakter valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7501773a-eebb-4ed2-b5d9-f364d73a181e</testCaseGuid>
+</TestCaseEntity>

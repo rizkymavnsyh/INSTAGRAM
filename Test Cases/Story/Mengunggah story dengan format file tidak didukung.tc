@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Mengunggah story dengan format file tidak didukung</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a72d4b1f-442e-42f3-98ba-990336ce5974</testCaseGuid>
+</TestCaseEntity>

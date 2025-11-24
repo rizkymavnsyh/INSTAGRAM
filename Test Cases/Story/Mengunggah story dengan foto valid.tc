@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Mengunggah story dengan foto valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>afdc1880-4395-4cd2-b63e-eada986747ff</testCaseGuid>
+</TestCaseEntity>

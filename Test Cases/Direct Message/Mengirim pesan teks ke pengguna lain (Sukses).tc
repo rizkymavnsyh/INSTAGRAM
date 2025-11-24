@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Mengirim pesan teks ke pengguna lain (Sukses)</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fe07e5db-27d6-42ca-9d9e-ac93ce2d8d38</testCaseGuid>
+</TestCaseEntity>
